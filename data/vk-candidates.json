@@ -1,101 +1,5 @@
 [
   {
-    "id": "wall-222075297_877",
-    "club": {
-      "domain": "cyberplanik",
-      "name": "КиберПланик | СГЭУ",
-      "city": "Самара"
-    },
-    "title": "Готовы доказать, что вы лучшие? Мы собрали лучшие турниры, по киберспортивным дисциплинам в декабре, где ты сможешь это ",
-    "games": [
-      "CS2",
-      "Dota 2",
-      "MLBB"
-    ],
-    "format": "2x2",
-    "date": "2026-12-04",
-    "time": "18:00",
-    "startsAt": "2026-12-04T18:00:00+04:00",
-    "tz": "+04:00",
-    "regDeadline": {
-      "date": "2026-12-05",
-      "time": null
-    },
-    "prize": "Турнир по CS2 2х2 Wingman, общий призовой фонд — 50 000 рублей.",
-    "url": "https://vk.com/wall-222075297_877",
-    "postedAt": "2026-12-01T06:57:41.000Z",
-    "text": "🎮 Дайджест киберспортивных возможностей в декабре от КиберПланика! \n \nГотовы доказать, что вы лучшие? Мы собрали лучшие турниры, по киберспортивным дисциплинам в декабре, где ты сможешь это доказать! Листай карусель и выбери, в какой дисциплине ты лучший! \n \n🔫 Counter-Strike 2 \n🏆Кубок Губернатора Самарской области по компьютерному спорту \nОрганизатор: Федерация Компьютерного Спорта Самарской Области совместно с Министерством спорта Самарской Области \nРегистрация до 05.12.2026 \n🔗Ссылка на регистрацию для участия в дисциплинах, «Спортивное программирование» (3 человека в команде), Standoff 2 (2 человека в команде) и одиночных соревнованиях по дисциплинам «FC27», «Tekken 8», «Гонки Дронов» и «Just Dance»): vk.cc/cPVFsR \n🔗Ссылка на регистрацию для участия в командных дисциплинах (состав команды 5 чел) («Dota 2», «Counter-Strike 2», «Лазертаг», «MLBB»): vk.cc/cPVFmy \n \n4 декабря (Пятница) \nТурнир по CS2 2х2 Wingman, общий призовой фонд — 50 000 рублей. \n— Начало турнира в 18:00 по московскому времени. \n— Ссылка на регистрацию: https://vk.cc/clwru2 \n— Положение турнира: https://vk.cc/d4iFM1 \n— Вступить в турнир: https://cs2.fastcup.net/tournaments/20363 \n \n6 декабря (Воскресенье) \nONLINE Турнир по CS2 5х5, общий призовой фонд — 200 000 рублей \n— Начало турнира в 12:00 по московскому времени \n— Ссылка на регистрацию: https://vk.cc/clwru2 \n— Вступить в клуб на Faceit: https://vk.cc/cAXpLl \n— Положение турнира: https://vk.cc/d4iRQR \n— Вступить в турнир: https://vk.cc/d4nkZA \n \n11"
-  },
-  {
-    "id": "wall-238935060_92",
-    "club": {
-      "domain": "special_pc_club",
-      "name": "СПЕШЛ / Компьютерный клуб",
-      "city": "Липецк"
-    },
-    "title": "НОВЫЙ ТУРНИР В «СПЕШЛ» — DOTA 2!",
-    "games": [
-      "Dota 2"
-    ],
-    "format": "1x1",
-    "date": "2026-12-04",
-    "time": "18:00",
-    "startsAt": "2026-12-04T18:00:00+03:00",
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": "🏆 Призы:",
-    "url": "https://vk.com/wall-238935060_92",
-    "postedAt": "2026-11-26T19:25:22.000Z",
-    "text": "🔥 НОВЫЙ ТУРНИР В «СПЕШЛ» — DOTA 2!\n\nГотов проверить свои навыки и показать, кто сильнее в дуэли один на один? Тогда присоединяйся к нашему турниру!\n\n📅 Дата: 4 декабря\n⏰ Время: 18:00\n🎮 Игра: Dota 2\n⚔️ Формат: 1×1\n🎲 Выбор персонажа: случайный\n\n🏆 Призы:\n🥇 1 место — «Пакет Ночь»\n🥈 2 место — «Пакет 6 часов»\n🥉 3 место — «Пакет 4 часа»\n\n🎁 Каждый участник получит 1 час на игровой аккаунт!\n\n📝 Регистрация: в клубе «Спешл» или по ссылке:\nhttps://forms.gle/mCx4tPWeEVPbgpsL6\n\nПриходи, принимай вызов и докажи, кто настоящий мастер Dota 2!\n\nУвидимся в клубе! 🔥\n\n#Спешл #Dota2 #Турнир #Липецк"
-  },
-  {
-    "id": "wall-228937555_384",
-    "club": {
-      "domain": "k7cyber",
-      "name": "Компьютерный клуб K7| САРАТОВ",
-      "city": "Саратов"
-    },
-    "title": "Турнир по CS2 переносится!",
-    "games": [
-      "CS2"
-    ],
-    "format": null,
-    "date": "2026-12-04",
-    "time": null,
-    "startsAt": null,
-    "tz": "+04:00",
-    "regDeadline": {
-      "date": "2026-12-03",
-      "time": null
-    },
-    "prize": null,
-    "url": "https://vk.com/wall-228937555_384",
-    "postedAt": "2026-11-23T12:51:58.000Z",
-    "text": "Турнир по CS2 переносится! \n \nПричина переноса — отказ от участия двух команд. Чтобы дать возможность другим коллективам присоединиться, мы продлеваем набор. \n \n📅 До 3 декабря — набор команд. \n🔥 4 декабря— старт турнира! \n \n📝 Регистрация: \n \n👥 Полная команда из 5 человек: \nhttps://forms.gle/ecYXJ3GJetWFhkUt8 \n \n🎯 Нет полной команды(2-4 человека тоже можно)? Регистрируйся здесь — поможем найти тиммейтов: \nhttps://forms.gle/w9X31evZwJcm2H1AA \n \nУспевайте собрать состав и заявить о себе! 💪 \n \n🏆 Ждём всех на турнире!"
-  },
-  {
-    "id": "wall-238935060_105",
-    "club": {
-      "domain": "special_pc_club",
-      "name": "СПЕШЛ / Компьютерный клуб",
-      "city": "Липецк"
-    },
-    "title": "УЖЕ ЗАВТРА — ТУРНИР ПО DOTA 2 В «СПЕШЛ»!",
-    "games": [
-      "Dota 2"
-    ],
-    "format": "1x1",
-    "date": "2026-12-04",
-    "time": "18:00",
-    "startsAt": "2026-12-04T18:00:00+03:00",
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": "Время проверить свои навыки, показать красивую игру и побороться за призовые места! 🎮",
-    "url": "https://vk.com/wall-238935060_105",
-    "postedAt": "2026-12-03T19:29:41.000Z",
-    "text": "🔥 УЖЕ ЗАВТРА — ТУРНИР ПО DOTA 2 В «СПЕШЛ»!\n\nВремя проверить свои навыки, показать красивую игру и побороться за призовые места! 🎮\n\nЖдём всех участников и желающих поддержать игроков завтра к 18:00!\n\n📅 Дата: 4 декабря\n⏰ Начало: 18:00\n🎮 Игра: Dota 2\n⚔️ Формат: 1×1, случайные герои\n\nПриходи сам, зови друзей и становись частью игрового вечера!\n\nУвидимся в клубе! 🔥\n\n#Спешл #Dota2 #Турнир #Киберспорт #Липецк"
-  },
-  {
     "id": "wall-178973410_117774",
     "club": {
       "domain": "cyberlife_ulsk",
@@ -815,6 +719,28 @@
     "text": "🔥 ТУРНИР ПО CS2 2x2 В X-GAME 2.0! 🔥\nГотов доказать, что ваш дуэт — лучший на сервере? Собирай напарника и залетай на LAN-турнир в компьютерном клубе x-game 2.0! Никакого пинга, только честный скилл, живые эмоции и топовое железо.\n📅 Когда: 12.12.2026, 16:00\n📍 Где: Компьютерный клуб x-game 2.0 (Мельникайте, 55)\n🎮 Формат: 2x2, BO1\n💰 Взнос: [500р с команды]\n🏆 ПРИЗОВОЙ ФОНД:\n🥇 1 место — 2500рублей на команду\n🥈 2 место — 1500рублей на команду\n🥉 3 место — 1000 бонусов на команду\n⚡ Как попасть на турнир:\nПросто написать в группу во ВКонтакте и зарегистрировать свою команду!\nКоличество слотов неограничено! Успей занять своё место в сетке!\n#cs2 #кс2 #турниркс2 #xgame20 #киберспорт #компьютерныйклуб"
   },
   {
+    "id": "wall-240315618_56",
+    "club": {
+      "domain": "setkasmol",
+      "name": "СЕТКА | Компьютерный клуб Смоленск",
+      "city": "Смоленск"
+    },
+    "title": "Турнир по DOTA2 в формате 1x1!",
+    "games": [
+      "Dota 2"
+    ],
+    "format": "1x1",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "startsAt": "2026-12-12T15:00:00+03:00",
+    "tz": "+03:00",
+    "regDeadline": null,
+    "prize": "💰Призовые:",
+    "url": "https://vk.com/wall-240315618_56",
+    "postedAt": "2026-12-07T20:33:42.000Z",
+    "text": "🏆Турнир по DOTA2 в формате 1x1!\n\n💰Призовые:\n\n🥇1 место - 3000 бонусов + 3000р\n🥈2 место - 2000 бонусов + 2000р\n🥉3 место - 1000 бонусов + 1000р\n\n🤓Условия участия:\n\n1. Подключиться к Discord-серверу https://discord.gg/AcQv3yJNJX и зарегистрировать команду по инструкции https://discord.com/channels/1463458520170102847/1464631847748243507\n2. Покупка 5 игровых часов\n\n☝️Каждое из трех условий необходимо выполнить всем участникам турнира \n\n📆12 ДЕКАБРЯ\n⏰15:00\n🙇‍♂️DOTA2 1x1\n\nУвидимся в СЕТКЕ!🕸️"
+  },
+  {
     "id": "wall-221251969_898",
     "club": {
       "domain": "undergroundkrasnodar1",
@@ -1434,6 +1360,29 @@
     "text": "🔥 ТУРНИР ПО CS2 В BYTE BUNKER 🔥\n\nСобирай пятёрку и покажи, на что способна твоя команда! Встречаемся в клубе BYTE BUNKER на жарком турнире в формате 5x5.\n\n• Дата: 15.12.2026\n• Время старта: 15:00\n• Формат: 5 на 5\n• Взнос: 800₽ (50% идёт на баланс клуба)\n\n⚡ Бонус для каждого участника: всем игрокам турнира подарят энергетик GORILLA от наших партнёров — заряд бодрости на все раунды гарантирован!\n\nРегистрация: https://docs.google.com/forms/d/e/1FAIpQLSd-MV42qXIKO-MlZUtq9yCSWkXEAA1doY2yGFtGVOPqGhZdTw/viewform?pli=1\n\nПодробности и запись — у администратора клуба. Не пропусти!"
   },
   {
+    "id": "wall-188146859_37373",
+    "club": {
+      "domain": "cyberarena40",
+      "name": "КА*40 | Киберспортивный клуб | Калуга",
+      "city": "Калуга"
+    },
+    "title": "Два дня, две легендарные игры и максимум киберспортивной атмосферы! Турниры в клубе сразу по двум дисциплинам",
+    "games": [
+      "CS2",
+      "Dota 2"
+    ],
+    "format": null,
+    "date": "2026-12-19",
+    "time": "12:00",
+    "startsAt": "2026-12-19T12:00:00+03:00",
+    "tz": "+03:00",
+    "regDeadline": null,
+    "prize": "Подробности призов мы разместим в отдельных постах, подписывайся, чтобы не пропустить! Формат зависит от количества заяв",
+    "url": "https://vk.com/wall-188146859_37373",
+    "postedAt": "2026-12-07T16:32:49.000Z",
+    "text": "🎮 КИБЕРСПОРТИВНЫЕ ВЫХОДНЫЕ В КА*40!\n \nДва дня, две легендарные игры и максимум киберспортивной атмосферы! Турниры в клубе сразу по двум дисциплинам 🙌\n \nПройди регистрацию на турнир сейчас:\n🔥 19 декабря | 12:00 — DOTA 2\nРегистрация: https://forms.yandex.ru/u/6b16ddb595add5a770dca904\n \n⚡ 20 декабря | 12:00 — CS2\nРегистрация: https://forms.yandex.ru/u/6a512bd7d046889402875cc1\n \nПодробности призов мы разместим в отдельных постах, подписывайся, чтобы не пропустить! Формат зависит от количества заявок, поэтому собирай всю команду и проходите регистрацию.\n\nСообщение сообществу"
+  },
+  {
     "id": "wall-233643515_130",
     "club": {
       "domain": "districs_kzn",
@@ -1652,6 +1601,31 @@
     "url": "https://vk.com/wall-232353757_305",
     "postedAt": "2026-11-29T19:20:53.000Z",
     "text": "💰 20 000 ₽ на кону и бонусы каждому – погнали регаться!\n\nАнонс турнира по CS2 в SHOOTER уже вышел, теперь открываем запись.\n\nИграем 20 декабря (воскресенье) в 14:00, LAN, BO3 (Double Elimination), адрес тот же – пр. Ветеранов, 140.\n\nДаже если до финала не дойдете – всухую не уйдете: за участие каждому капает 1000 бонусов, тройке лидеров – доля призового фонда (70% / 30%) и 4000 бонусов за топ-3.\n\nЗалетайте по ссылке: https://forms.yandex.ru/cloud/6a90518c1f1eb544c09c123d\n\nИ не забудьте прочитать регламент в нашем канале – чтобы не словить сюрпризов с профилем LANGAME, Steam или правилами на площадке.\n\nКто уже готов забирать свой выигрыш? Ставьте на этот пост 🔥\n\nСообщение сообществу"
+  },
+  {
+    "id": "wall-190648407_7848",
+    "club": {
+      "domain": "darkwallclub",
+      "name": "DARKWALL - Компьютерный клуб | Санкт-Петербург",
+      "city": "Санкт-Петербург"
+    },
+    "title": "Анонсируем кубок DARKWALL по CS2 – выходи на LAN со своей пятёркой и покажи скилл!",
+    "games": [
+      "CS2"
+    ],
+    "format": "5x5",
+    "date": "2026-12-20",
+    "time": null,
+    "startsAt": null,
+    "tz": "+03:00",
+    "regDeadline": {
+      "date": "2026-12-15",
+      "time": null
+    },
+    "prize": "💰 Призовой фонд – до 256.000₽",
+    "url": "https://vk.com/wall-190648407_7848",
+    "postedAt": "2026-12-07T11:31:49.000Z",
+    "text": "🏆 Анонсируем кубок DARKWALL по CS2 – выходи на LAN со своей пятёркой и покажи скилл!\n\nПора показать, чего стоит ваш стак! С 17 по 20 декабря закрываем соревновательный сезон большим командным турниром: четыре дня, две площадки, топовые ПК и до 16 команд в борьбе за Кубок DARKWALL 🔥\n\n💰 Призовой фонд – до 256.000₽\n🤑 Регистрационный взнос – 20.000₽ с команды, или 4.000₽ с игрока. 80% от всех взносов направляются в призовой фонд.\n\n⭐ За что ещё придётся побороться:\n— Кубок и медали призёрам\n— Девайсы от REDRAGON\n— Индивидуальная награда MVP\n\n📌 Формат турнира:\n— Командный LAN 5×5\n— От 8 до 16 команд\n— Групповой этап GSL + плей-офф Single Elimination\n— Все матчи: Best-of-3\n— Лимит: 15.000 ELO на команду\n\n📍 Где играем:\n— DARKWALL на пр. Большевиков, 7к3\n— DARKWALL на пр. Маршала Блюхера, 9к1\n\n🎥 Трансляция: twitch.tv/DARKWALL_LAN\n💻 Матчи: на турнирной платформе LANGAME\n🎧 TeamSpeak-сервер: DARKWALL\n\n💬 Наш чат турниров: http://clck.ru/3PAKjs\n⚡ Подробнее о DARKWALL SLAM: http://vk.cc/cU45gd\n\n⏳ Регистрация продлится до 15 декабря! Успей подать заявку: https://vk.cc/d4HxTB\n\nЕсли у тебя ещё нет команды, то можешь предложить свою кандидатуру в комментариях! SOLO, DUO, TRIO – неважно, главное твоё желание! Расскажи о себе, возможно тебя заметят 👇\n\nСобирай состав, обсуждай стратегии и готовься к борьбе за кубок ❤"
   },
   {
     "id": "wall-223065328_819",
@@ -2759,578 +2733,6 @@
     "url": "https://vk.com/wall-230769035_1187",
     "postedAt": "2026-12-02T16:42:57.000Z",
     "text": "ПОРА! Пора знакомить вас с теми, кто поддержал наши грядущие турниры! 🎮\n\n🥽 AVATAR ARENA — ПОГРУЖЕНИЕ В ДРУГУЮ РЕАЛЬНОСТЬ!\n\nАрена виртуальной реальности, где ты можешь стать героем любимой игры, испытать невероятные эмоции и сразиться с друзьями в виртуальных мирах!\n\nЗдесь обычный игровой вечер превращается в настоящее приключение. Надевай VR-очки, бери контроллеры и отправляйся навстречу новым впечатлениям!\n\n[AVATAR ARENA | Арена виртуальной реальности](https://vk.ru/avatararenasykt)\n\nА если ты всё ещё не оставил свою заявку на турниры 29 ноября — FIFA 27 и CS2 2на2, то ещё успеешь исправить это недоразумение по ссылке тут 🤜\n\n[Оставить заявку на участие](https://script.google.com/macros/s/AKfycbyVwDeGK8dhADMxfQBxJliXmAIkqOTc851rxVIC-4RYsAdRrolia4ymSeZUuYbwRuErAA/exec)\n\nЖдём тебя, бро! 🔥"
-  },
-  {
-    "id": "wall-210839760_75677",
-    "club": {
-      "domain": "cyberx_astrakhan",
-      "name": "Cyberx Астрахань Кирова, 1 Компьютерный клуб",
-      "city": "Астрахань"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+04:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-210839760_75677",
-    "postedAt": "2026-11-23T21:07:41.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-188012560_239510",
-    "club": {
-      "domain": "cyberx_community",
-      "name": "CyberX Community | Сеть компьютерных клубов",
-      "city": "Москва"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-188012560_239510",
-    "postedAt": "2026-11-23T13:33:30.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3 \n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️- участвую\n#cyberx"
-  },
-  {
-    "id": "wall-225664333_2191",
-    "club": {
-      "domain": "cyberxv",
-      "name": "CyberX Ростов Ворошиловский Киберклуб",
-      "city": "Ростов-на-Дону"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-225664333_2191",
-    "postedAt": "2026-11-23T21:07:19.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-227680694_551",
-    "club": {
-      "domain": "cyberxsuvorovskiy",
-      "name": "CyberX Ростов ЖК Суворовский Киберклуб",
-      "city": "Ростов-на-Дону"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-227680694_551",
-    "postedAt": "2026-11-23T21:06:54.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-231346624_375",
-    "club": {
-      "domain": "rostov_bolshaya_sadovaya",
-      "name": "CyberX Ростов Большая Садовая Компьютерный клуб",
-      "city": "Ростов-на-Дону"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-231346624_375",
-    "postedAt": "2026-11-23T21:09:39.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-188764729_10754",
-    "club": {
-      "domain": "cyberx_samara",
-      "name": "CyberX | Самара | Компьютерный клуб",
-      "city": "Самара"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+04:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-188764729_10754",
-    "postedAt": "2026-11-23T21:08:50.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-229791829_450",
-    "club": {
-      "domain": "new_samara_cyberx",
-      "name": "CyberX Самара Николая Баженова Киберклуб",
-      "city": "Самара"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+04:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-229791829_450",
-    "postedAt": "2026-11-23T21:07:08.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-226048657_2706",
-    "club": {
-      "domain": "cyberxspbmirgorod",
-      "name": "CyberX | Спб | Площадь Восстания Киберклуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-226048657_2706",
-    "postedAt": "2026-11-23T21:07:34.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-183229655_2862",
-    "club": {
-      "domain": "cyberxspbmedikov",
-      "name": "CyberX | СПБ Медиков 10к1 | Компьютерный клуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-183229655_2862",
-    "postedAt": "2026-11-23T21:09:11.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-191668488_2340",
-    "club": {
-      "domain": "cyberx.spb.ozerki",
-      "name": "CyberX | Озерки | Компьютерный клуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-191668488_2340",
-    "postedAt": "2026-11-23T21:09:43.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-196128572_4385",
-    "club": {
-      "domain": "cyberx.spb.kupchino",
-      "name": "CyberX | Купчино | Компьютерный клуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-196128572_4385",
-    "postedAt": "2026-11-23T21:08:16.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-191893482_6885",
-    "club": {
-      "domain": "cyberx.spb.narodnaya",
-      "name": "CyberX | СПб, Народная | Компьютерный клуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-191893482_6885",
-    "postedAt": "2026-11-23T21:09:20.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-227680553_566",
-    "club": {
-      "domain": "cyberx_karpinskogo",
-      "name": "CyberX | СПб | Карпинского | Киберклуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-227680553_566",
-    "postedAt": "2026-11-23T21:07:00.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-223720309_12800",
-    "club": {
-      "domain": "cyberx24",
-      "name": "CyberX | СПБ Международная | Компьютерный клуб",
-      "city": "Санкт-Петербург"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-223720309_12800",
-    "postedAt": "2026-11-23T21:07:12.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-228559670_985",
-    "club": {
-      "domain": "cyberxsaratov",
-      "name": "CyberX Саратов Компьютерный клуб",
-      "city": "Саратов"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+04:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-228559670_985",
-    "postedAt": "2026-11-23T21:09:41.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-231429213_816",
-    "club": {
-      "domain": "cyberx_sev",
-      "name": "CyberX | Компьютерный клуб | Севастополь",
-      "city": "Севастополь"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-231429213_816",
-    "postedAt": "2026-11-23T21:08:26.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-191912392_108899",
-    "club": {
-      "domain": "cyberx.simferopol",
-      "name": "CyberX компьютерный клуб",
-      "city": "Симферополь"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-191912392_108899",
-    "postedAt": "2026-11-23T21:06:58.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-213643577_7664",
-    "club": {
-      "domain": "cyberx_sochi",
-      "name": "CyberX | Сочи | Компьютерный клуб",
-      "city": "Сочи"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-213643577_7664",
-    "postedAt": "2026-11-23T21:07:58.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-230769035_1172",
-    "club": {
-      "domain": "cyberx_sykt",
-      "name": "CyberX|Сыктывкар|Компьютерный клуб",
-      "city": "Сыктывкар"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-230769035_1172",
-    "postedAt": "2026-11-23T21:08:24.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-210530794_7371",
-    "club": {
-      "domain": "cyberx_ulan_ude",
-      "name": "CyberX | Улан-Удэ | Компьютерный клуб",
-      "city": "Улан-Удэ"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+08:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-210530794_7371",
-    "postedAt": "2026-11-23T21:08:35.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-210776309_21297",
-    "club": {
-      "domain": "cyberx_ufa",
-      "name": "CyberX | Уфа Гостиный двор | Компьютерный клуб",
-      "city": "Уфа"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+05:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-210776309_21297",
-    "postedAt": "2026-11-23T21:07:17.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-196832055_40018",
-    "club": {
-      "domain": "cyberx.cheboksary",
-      "name": "CyberX | Чебоксары | Компьютерный клуб",
-      "city": "Чебоксары"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-196832055_40018",
-    "postedAt": "2026-11-23T21:07:06.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-226161905_1251",
-    "club": {
-      "domain": "cyberxcheb",
-      "name": "CyberX | Чебоксары ЮЗР | Компьютерный клуб",
-      "city": "Чебоксары"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-226161905_1251",
-    "postedAt": "2026-11-23T21:08:14.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-228628403_367",
-    "club": {
-      "domain": "clubcyberx",
-      "name": "CyberX Чита Компьютерный клуб",
-      "city": "Чита"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+09:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-228628403_367",
-    "postedAt": "2026-11-23T21:06:56.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-226161618_6097",
-    "club": {
-      "domain": "cyberx_65",
-      "name": "CyberX | Южно-Сахалинск | Компьютерный клуб",
-      "city": "Южно-Сахалинск"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+11:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-226161618_6097",
-    "postedAt": "2026-11-23T21:09:00.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
-  },
-  {
-    "id": "wall-193009083_21550",
-    "club": {
-      "domain": "cyberxyar",
-      "name": "Cyberx | Ярославль | Компьютерный клуб",
-      "city": "Ярославль"
-    },
-    "title": "Последние турниры ноября",
-    "games": [
-      "CS2"
-    ],
-    "format": "5x5",
-    "date": null,
-    "time": null,
-    "startsAt": null,
-    "tz": "+03:00",
-    "regDeadline": null,
-    "prize": null,
-    "url": "https://vk.com/wall-193009083_21550",
-    "postedAt": "2026-11-23T21:09:18.000Z",
-    "text": "Последние турниры ноября ❤️\n\nКак зарегистрироваться:👇\n1⃣ Вступить в турнир по ссылке:\nCS 2 5x5: https://vk.cc/d4eIvJ\nFortnite DUO: https://vk.cc/d4eIx3\n2⃣ Заполнить заявку: https://vk.cc/d40T5e\n3⃣Перейти в наш ТГ-канал для общения с судьями и соперниками:\nhttps://vk.cc/cTXtbc\n\nРегламенты турниров: https://t.me/cybexrleaguetournaments/30/69330\n\n♥️ - участвую\n#cyberx"
   },
   {
     "id": "wall-225892552_608",
