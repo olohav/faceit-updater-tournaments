@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:24:56.614Z",
+  "updatedAt": "2026-12-17T13:40:34.263Z",
   "source": "FACEIT Data API v4",
   "count": 53,
   "tournaments": [
@@ -190,10 +190,10 @@
       "fee": null,
       "regEnd": "2026-12-19T00:00:00+03:00",
       "op": "CS2 School cup",
-      "teams": 32,
+      "teams": 16,
       "platform": "FACEIT",
       "ru": false,
-      "desc": "Турнир на FACEIT (CS2). Мест: 32. Старт в 15:00 по МСК.",
+      "desc": "Турнир на FACEIT (CS2). Мест: 16. Старт в 15:00 по МСК.",
       "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
       "contact": "Регистрация — на странице турнира на FACEIT.",
       "site": "https://www.faceit.com/ru/championship/f3b79324-daef-4b2b-ad15-fbf77df93a31/",
