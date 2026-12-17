@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:21:17.463Z",
+  "updatedAt": "2026-12-17T22:26:52.590Z",
   "source": "FACEIT Data API v4",
   "count": 55,
   "tournaments": [
@@ -541,7 +541,7 @@
     },
     {
       "id": "fc-34488901-8724-4675-b6e1-398a97cca449",
-      "name": "spdb nomber232",
+      "name": "MSI Gaming 5v5",
       "kind": "main",
       "disc": "CS2",
       "format": "Online",
