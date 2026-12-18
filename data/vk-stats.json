@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-17T23:17:37.963Z",
-  "minutes": 51,
+  "runAt": "2026-12-18T06:42:37.896Z",
+  "minutes": 54,
   "clubsTotal": 2324,
   "posts": 80535,
   "rejected": {
     "нет слова «турнир»": 72317,
-    "нет нужной игры": 3993,
+    "нет нужной игры": 3992,
     "турнир уже начался или прошёл": 1152,
     "устарел": 806,
     "нет призыва к участию": 657,
@@ -22,9 +22,9 @@
     "15": 4,
     "100": 14
   },
-  "newCandidates": 0,
-  "candidatesTotal": 254,
-  "candidatesUndated": 168,
-  "candidatesNoPrize": 167,
+  "newCandidates": 1,
+  "candidatesTotal": 255,
+  "candidatesUndated": 169,
+  "candidatesNoPrize": 168,
   "clubsWithCandidates": 151
 }
