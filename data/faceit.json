@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:16:57.408Z",
+  "updatedAt": "2026-12-19T08:01:42.013Z",
   "source": "FACEIT Data API v4",
   "count": 60,
   "tournaments": [
@@ -65,7 +65,7 @@
       "startsAt": "2026-12-19T14:00:00+03:00",
       "prize": null,
       "fee": null,
-      "regEnd": "2026-12-19T12:00:00+03:00",
+      "regEnd": "2026-12-19T13:00:00+03:00",
       "op": "KAIFCUP",
       "teams": 8,
       "platform": "FACEIT",
