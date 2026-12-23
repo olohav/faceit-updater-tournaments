@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T21:36:36.286Z",
+  "updatedAt": "2026-12-22T23:30:38.396Z",
   "source": "FACEIT Data API v4",
-  "count": 64,
+  "count": 63,
   "tournaments": [
     {
       "id": "fc-9e89f429-fdc7-4a64-b4c1-22ec3cffaa71",
@@ -25,30 +25,6 @@
       "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
       "contact": "Регистрация — на странице турнира на FACEIT.",
       "site": "https://www.faceit.com/ru/championship/9e89f429-fdc7-4a64-b4c1-22ec3cffaa71/",
-      "siteName": "Страница на FACEIT",
-      "social": []
-    },
-    {
-      "id": "fc-a10d950e-f129-492e-a0ad-64fefb2cf13e",
-      "name": "LDUFK WIGMAN",
-      "kind": "main",
-      "disc": "CS2",
-      "format": "Online",
-      "city": "Онлайн (FACEIT)",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "startsAt": "2026-12-23T02:00:00+03:00",
-      "prize": null,
-      "fee": null,
-      "regEnd": "2026-12-23T01:00:00+03:00",
-      "op": "LDUFK",
-      "teams": 32,
-      "platform": "FACEIT",
-      "ru": false,
-      "desc": "Турнир на FACEIT (CS2). Мест: 32. Старт в 02:00 по МСК. TEST",
-      "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
-      "contact": "Регистрация — на странице турнира на FACEIT.",
-      "site": "https://www.faceit.com/ru/championship/a10d950e-f129-492e-a0ad-64fefb2cf13e/",
       "siteName": "Страница на FACEIT",
       "social": []
     },
