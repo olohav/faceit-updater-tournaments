@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:35:54.586Z",
+  "updatedAt": "2026-12-24T10:30:39.599Z",
   "source": "FACEIT Data API v4",
   "count": 66,
   "tournaments": [
@@ -379,7 +379,7 @@
       "startsAt": "2026-12-27T20:00:00+03:00",
       "prize": null,
       "fee": null,
-      "regEnd": "2026-12-26T00:00:00+03:00",
+      "regEnd": "2026-12-27T01:55:00+03:00",
       "op": "ITAL'GO",
       "teams": 8,
       "platform": "FACEIT",
