@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:08:05.408Z",
+  "updatedAt": "2026-12-29T20:23:16.854Z",
   "source": "FACEIT Data API v4",
-  "count": 61,
+  "count": 60,
   "tournaments": [
     {
       "id": "fc-b23f0574-8525-47af-a49a-af7463bd58f1",
@@ -50,31 +50,6 @@
       "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
       "contact": "Регистрация — на странице турнира на FACEIT.",
       "site": "https://www.faceit.com/ru/championship/61bc1979-1a3e-4256-8701-7b8ed27539b2/",
-      "siteName": "Страница на FACEIT",
-      "social": []
-    },
-    {
-      "id": "fc-b69bf9af-ed4b-4641-b148-3f613278b3cd",
-      "name": "SkinClub SINGAPORE LEGENDS stage 3",
-      "kind": "main",
-      "disc": "CS2",
-      "format": "Online",
-      "city": "Онлайн (FACEIT)",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+03:00",
-      "endUnknown": true,
-      "prize": null,
-      "fee": null,
-      "regEnd": "2026-12-29T19:45:00+03:00",
-      "op": "SkinClub Global League",
-      "teams": 32,
-      "platform": "FACEIT",
-      "ru": false,
-      "desc": "Турнир на FACEIT (CS2). Мест: 32. Старт в 20:00 по МСК. # To check the current seasonal rankings, head over to the Skin.Club Community 👉🏻 https://l.skin.club/Tournaments - 👀Please read the tournament rules carefully👀",
-      "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
-      "contact": "Регистрация — на странице турнира на FACEIT.",
-      "site": "https://www.faceit.com/ru/championship/b69bf9af-ed4b-4641-b148-3f613278b3cd/",
       "siteName": "Страница на FACEIT",
       "social": []
     },
