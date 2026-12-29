@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T02:01:47.903Z",
+  "updatedAt": "2026-12-29T07:36:43.429Z",
   "source": "FACEIT Data API v4",
-  "count": 54,
+  "count": 55,
   "tournaments": [
     {
       "id": "fc-b23f0574-8525-47af-a49a-af7463bd58f1",
@@ -793,6 +793,30 @@
       "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
       "contact": "Регистрация — на странице турнира на FACEIT.",
       "site": "https://www.faceit.com/ru/championship/a3e2d74a-ce40-4c8f-80b4-d3187259e2af/",
+      "siteName": "Страница на FACEIT",
+      "social": []
+    },
+    {
+      "id": "fc-c0311348-e784-4df7-8657-fe7569be300e",
+      "name": "TANDEM [Open Cup 1]",
+      "kind": "main",
+      "disc": "CS2",
+      "format": "Online",
+      "city": "Онлайн (FACEIT)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startsAt": "2027-01-16T19:05:00+03:00",
+      "prize": null,
+      "fee": null,
+      "regEnd": "2027-01-16T19:00:00+03:00",
+      "op": "TANDEM",
+      "teams": 32,
+      "platform": "FACEIT",
+      "ru": false,
+      "desc": "Турнир на FACEIT (CS2). Мест: 32. Старт в 19:05 по МСК. Welcome to first Open Cup organized by TANDEM. 1st - [$10 prize and +150 TANDEM points] 2nd - [+60 TANDEM points] 3-4 - [+20 TANDEM points] TANDEM is a competitive platform dedicated to CS2 2v2. We create tournaments, rankings and competitive experiences built around one simple idea: two players, one team. Our goal is to push 2v2 Counter-Strike forward as a competitive discipline. Find your tandem",
+      "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
+      "contact": "Регистрация — на странице турнира на FACEIT.",
+      "site": "https://www.faceit.com/ru/championship/c0311348-e784-4df7-8657-fe7569be300e/",
       "siteName": "Страница на FACEIT",
       "social": []
     },
