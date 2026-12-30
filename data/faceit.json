@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:56:59.123Z",
+  "updatedAt": "2026-12-30T21:30:53.283Z",
   "source": "FACEIT Data API v4",
   "count": 58,
   "tournaments": [
@@ -11,7 +11,7 @@
       "format": "Online",
       "city": "Онлайн (FACEIT)",
       "start": "2026-12-16",
-      "end": "2027-01-06",
+      "end": "2027-01-07",
       "startsAt": "2026-12-16T14:08:00+03:00",
       "endUnknown": true,
       "prize": null,
