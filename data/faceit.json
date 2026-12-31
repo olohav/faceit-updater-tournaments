@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T21:30:53.283Z",
+  "updatedAt": "2026-12-31T07:04:57.680Z",
   "source": "FACEIT Data API v4",
-  "count": 58,
+  "count": 57,
   "tournaments": [
     {
       "id": "fc-9e89f429-fdc7-4a64-b4c1-22ec3cffaa71",
@@ -25,30 +25,6 @@
       "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
       "contact": "Регистрация — на странице турнира на FACEIT.",
       "site": "https://www.faceit.com/ru/championship/9e89f429-fdc7-4a64-b4c1-22ec3cffaa71/",
-      "siteName": "Страница на FACEIT",
-      "social": []
-    },
-    {
-      "id": "fc-67d980ca-02ac-4266-a429-8fc572020109",
-      "name": "insproo",
-      "kind": "main",
-      "disc": "CS2",
-      "format": "Online",
-      "city": "Онлайн (FACEIT)",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "startsAt": "2026-12-31T08:34:00+03:00",
-      "prize": null,
-      "fee": null,
-      "regEnd": "2026-12-31T07:34:00+03:00",
-      "op": "insproo",
-      "teams": 32,
-      "platform": "FACEIT",
-      "ru": false,
-      "desc": "Турнир на FACEIT (CS2). Мест: 32. Старт в 08:34 по МСК.",
-      "fee_note": "Условия участия и взнос — на странице турнира на FACEIT.",
-      "contact": "Регистрация — на странице турнира на FACEIT.",
-      "site": "https://www.faceit.com/ru/championship/67d980ca-02ac-4266-a429-8fc572020109/",
       "siteName": "Страница на FACEIT",
       "social": []
     },
